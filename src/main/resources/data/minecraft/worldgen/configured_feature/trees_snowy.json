@@ -8,11 +8,11 @@
         "feature": "minecraft:fallen_spruce_tree"
       },
       {
-        "chance": 0.00125,
+        "chance": 0.0035,
         "feature": "minecraft:mega_spruce_checked"
       },
       {
-        "chance": 0.00125,
+        "chance": 0.0035,
         "feature": "minecraft:mega_pine_checked"
       }
     ]
